@@ -31,7 +31,7 @@ checks = {
 }
 m = json.loads(z.read("manifest.json"))
 checks["manifest names this plugin"] = m.get("Name") == "KotlinForHytale" and (m.get("Main") or "").endswith("kotlinforhytale.Plugin")
-checks["server version pinned"] = m.get("ServerVersion", "").startswith("=0.7")
+checks["server version pinned"] = m.get("ServerVersion", "").startswith("=0.8")
 
 for k, v in checks.items():
     print(("OK  " if v else "FAIL"), k)
